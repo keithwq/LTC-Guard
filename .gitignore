@@ -1,0 +1,26 @@
+# Legacy residual locked directories (do not track in parent repo)
+/ts/
+/sanjia/
+
+# Secrets, local env, raw thermal frames, databases, large archives
+.env
+.env.*
+!.env.example
+*.bin
+*.db
+*.sqlite3*
+*.zip
+*.rar
+*.7z
+
+# Python / Node / OS / Editor / Agent local scratch
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+.pytest_cache/
+.superpowers/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

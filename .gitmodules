@@ -1,0 +1,15 @@
+[submodule "code/ts"]
+	path = code/ts
+	url = https://github.com/keithwq/ltc-ts.git
+[submodule "code/train-workbench"]
+	path = code/train-workbench
+	url = https://github.com/keithwq/ltc-train-workbench.git
+[submodule "code/sanjia"]
+	path = code/sanjia
+	url = https://github.com/keithwq/ltc-sanjia.git
+[submodule "research/mi1602-ltc-ml"]
+	path = research/mi1602-ltc-ml
+	url = https://github.com/keithwq/ltc-research-ml.git
+[submodule "ops/dev-infra"]
+	path = ops/dev-infra
+	url = https://github.com/keithwq/ltc-dev-infra.git
